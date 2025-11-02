@@ -1,0 +1,52 @@
+{
+  "models": {
+    "llama": "./Llama-3.2-1B-Instruct",
+    "piper": "./piper_models",
+    "whisper_cache": "./temp/whisper_cache"
+  },
+  "data": {
+    "logs": "./logs",
+    "temp": "./temp",
+    "cache": "./cache",
+    "uploads": "./temp/uploads"
+  },
+  "services": {
+    "python": "./python",
+    "frontend": "./frontend",
+    "scripts": "./scripts"
+  },
+  "config": {
+    "node": "./config",
+    "python": "./python/config.py",
+    "audio": "./config/audio-settings.json",
+    "system": "./config/system-paths.json"
+  },
+  "executables": {
+    "python": {
+      "windows": "python",
+      "linux": "python3",
+      "darwin": "python3"
+    },
+    "pip": {
+      "windows": "pip",
+      "linux": "pip3",
+      "darwin": "pip3"
+    }
+  },
+  "browser": {
+    "chrome_paths": {
+      "windows": [
+        "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+        "C:\\Program Files (x86)\\Google\\Chrome\\Application\\chrome.exe"
+      ],
+      "linux": [
+        "/usr/bin/google-chrome",
+        "/usr/bin/chromium-browser",
+        "/snap/bin/chromium"
+      ],
+      "darwin": [
+        "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
+      ]
+    }
+  }
+}

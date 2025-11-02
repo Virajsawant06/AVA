@@ -1,0 +1,208 @@
+# Environment and Configuration
+.env
+.env.local
+.env.production
+.env.staging
+
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+coverage/
+.nyc_output
+
+# Dependency directories
+node_modules/
+jspm_packages/
+
+# Optional npm cache directory
+.npm
+
+# Optional REPL history
+.node_repl_history
+
+# Output of 'npm pack'
+*.tgz
+
+# Yarn Integrity file
+.yarn-integrity
+
+# Next.js build output
+.next/
+out/
+
+# Build directories
+build/
+dist/
+frontend/dist/
+frontend/.next/
+frontend/out/
+
+# Model files (too large for git - GitHub 100MB limit)
+Llama-3.2-1B-Instruct/
+piper_models/
+models/
+*.bin
+*.safetensors
+*.gguf
+*.ggml
+*.pt
+*.pth
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+*.joblib
+*.model
+*.onnx
+*.tflite
+*.pb
+
+# Large AI/ML files
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.zip
+*checkpoint*
+*model_*
+*weights_*
+*embeddings*
+*vectors*
+*vocab*
+*tokenizer*
+
+# Hugging Face cache
+.cache/
+transformers_cache/
+huggingface_hub/
+
+# PyTorch model files
+pytorch_model.bin
+model.safetensors
+config.json
+tokenizer.json
+tokenizer_config.json
+special_tokens_map.json
+vocab.txt
+merges.txt
+
+# Whisper model files
+*.whisper
+whisper_models/
+
+# TTS model files
+*.piper
+*.vits
+*.tacotron
+*.waveglow
+
+# Dataset files
+datasets/
+data/
+*.csv
+*.tsv
+*.json.gz
+*.parquet
+
+# Large media files
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.webm
+*.flv
+
+# Conda environment
+ava-env/
+.conda/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# pyenv
+.python-version
+
+# Environments
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# mkdocs documentation
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+
+# Audio files (can be large)
+*.wav
+*.mp3
+*.flac
+*.ogg
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Backup files
+*.bak
+*.backup
+
+# Local configuration overrides
+config/local.json
+config/development.json
+config/production.json
+

@@ -1,0 +1,61 @@
+{
+  "name": "ava-voice-assistant",
+  "version": "1.0.0",
+  "description": "AVA (AI Voice Assistant) - Local voice-controlled assistant system",
+  "main": "src/controller/index.js",
+  "scripts": {
+    "start": "node scripts/startup.js",
+    "dev": "nodemon scripts/startup.js",
+    "build": "npm run build:frontend",
+    "build:frontend": "cd frontend && npm run build",
+    "validate": "node scripts/validate-system.js",
+    "check": "node scripts/install-checker.js",
+    "install:all": "npm install && cd frontend && npm install && cd .. && pip install -r requirements.txt",
+    "setup": "npm run install:all && npm run check",
+    "start:verbose": "node scripts/startup.js --verbose",
+    "start:direct": "node --expose-gc src/controller/index.js",
+    "logs": "tail -f logs/ava-main.log",
+    "logs:error": "grep ERROR logs/ava-*.log",
+    "logs:performance": "grep performance logs/ava-main.log",
+    "logs:voice": "grep voice_command logs/ava-main.log",
+    "health": "curl -s http://localhost:3000/api/health | json_pp",
+    "performance": "curl -s http://localhost:3000/api/performance/report | json_pp",
+    "optimize": "curl -s http://localhost:3000/api/performance/recommendations | json_pp",
+    "gc": "curl -X POST http://localhost:3000/api/performance/gc",
+    "clean": "rm -rf logs/*.log.* temp/* cache/*",
+    "test": "node scripts/integration-test.js",
+    "test:integration": "node scripts/integration-test.js",
+    "setup:gemini": "python scripts/setup-gemini.py",
+    "gemini:enable": "echo 'Setting USE_GEMINI=true in .env' && node -e \"const fs=require('fs'); let env=fs.readFileSync('.env','utf8'); env=env.replace(/USE_GEMINI=false/g,'USE_GEMINI=true'); fs.writeFileSync('.env',env);\"",
+    "gemini:disable": "echo 'Setting USE_GEMINI=false in .env' && node -e \"const fs=require('fs'); let env=fs.readFileSync('.env','utf8'); env=env.replace(/USE_GEMINI=true/g,'USE_GEMINI=false'); fs.writeFileSync('.env',env);\"",
+    "test:email": "python test-email-module.py",
+    "test:actions": "node test-action-controller.js",
+    "test:files": "node test-file-operations.js",
+    "setup:email": "python setup-email.py"
+  },
+  "keywords": [
+    "voice-assistant",
+    "ai",
+    "local",
+    "speech-recognition"
+  ],
+  "author": "AVA Development Team",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "multer": "^1.4.5-lts.1",
+    "proxy-agent": "^6.5.0",
+    "puppeteer": "^21.5.2",
+    "ws": "^8.14.2"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "nodemon": "^3.0.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

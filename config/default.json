@@ -1,0 +1,42 @@
+{
+  "server": {
+    "port": 3000,
+    "host": "localhost"
+  },
+  "fastapi": {
+    "url": "http://localhost:8000",
+    "timeout": 30000,
+    "retries": 3
+  },
+  "dashboard": {
+    "websocket_port": 3001,
+    "update_interval": 1000,
+    "max_log_entries": 100
+  },
+  "system": {
+    "max_memory_usage_mb": 4096,
+    "cpu_cores": "auto",
+    "enable_memory_monitoring": true,
+    "memory_warning_threshold": 0.8,
+    "memory_cleanup_interval": 300000
+  },
+  "audio": {
+    "sample_rate": 16000,
+    "chunk_size": 1024,
+    "channels": 1,
+    "format": "wav"
+  },
+  "browser": {
+    "headless": false,
+    "timeout": 10000,
+    "viewport": {
+      "width": 1280,
+      "height": 720
+    }
+  },
+  "logging": {
+    "level": "info",
+    "max_file_size": "10MB",
+    "max_files": 3
+  }
+}

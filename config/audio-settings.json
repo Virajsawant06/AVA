@@ -1,0 +1,40 @@
+{
+  "input": {
+    "sample_rate": 16000,
+    "chunk_size": 1024,
+    "channels": 1,
+    "format": "wav",
+    "buffer_duration_ms": 500,
+    "silence_threshold": 0.01,
+    "silence_duration_ms": 1000
+  },
+  "output": {
+    "sample_rate": 22050,
+    "channels": 1,
+    "format": "wav",
+    "volume": 0.8,
+    "speed": 1.0
+  },
+  "processing": {
+    "noise_reduction": true,
+    "auto_gain_control": true,
+    "echo_cancellation": false,
+    "voice_activity_detection": true
+  },
+  "whisper": {
+    "model_size": "tiny",
+    "language": "en",
+    "temperature": 0.0,
+    "no_speech_threshold": 0.6,
+    "logprob_threshold": -1.0,
+    "compression_ratio_threshold": 2.4
+  },
+  "piper": {
+    "voice": "en_US-lessac-medium",
+    "speaker_id": 0,
+    "length_scale": 1.0,
+    "noise_scale": 0.667,
+    "noise_w": 0.8,
+    "sentence_silence": 0.2
+  }
+}

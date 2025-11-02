@@ -1,0 +1,11 @@
+# AVA Demo Backend Requirements
+fastapi==0.104.1
+uvicorn==0.24.0
+pydantic==2.5.0
+python-multipart==0.0.6
+
+# Optional: If you want to use the actual AVA modules
+# (These are already in the main project requirements.txt)
+# smtplib (built-in)
+# email (built-in)
+# asyncio (built-in)

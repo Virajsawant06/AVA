@@ -1,0 +1,11 @@
+{
+  "prefer_local": true,
+  "allow_online": false,
+  "selected_voices": {
+    "irish": "en-IE-EmilyNeural",
+    "american": "en-US-JennyNeural",
+    "australian": "en-AU-NatashaNeural"
+  },
+  "voice_rotation": true,
+  "privacy_mode": true
+}

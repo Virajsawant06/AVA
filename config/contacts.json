@@ -1,0 +1,26 @@
+{
+  "contacts": {
+    "krishnandu": {
+      "name": "Krishnandu",
+      "email": "krishnandugurey64@gmail.com",
+      "aliases": ["krishna", "krishnandu gurey"],
+      "relationship": "colleague"
+    },
+    "bhavya": {
+      "name": "Bhavya",
+      "email": "sharmabhavya0905@gmail.com", 
+      "aliases": ["bhavya sharma"],
+      "relationship": "colleague"
+    },
+    "viraj": {
+      "name": "Viraj",
+      "email": "virajsawant129@gmail.com",
+      "aliases": ["viraj sawant"],
+      "relationship": "colleague"
+    }
+  },
+  "groups": {
+    "team": ["krishnandu", "bhavya", "viraj"],
+    "colleagues": ["krishnandu", "bhavya", "viraj"]
+  }
+}
