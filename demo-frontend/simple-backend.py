@@ -135,10 +135,10 @@ class AVADemoHandler(BaseHTTPRequestHandler):
             
             # Demo mode - mock contacts
             mock_contacts = {
-                "krishnandu": {"name": "Krishnandu", "email": "krishnandugurey64@gmail.com"},
-                "krishna": {"name": "Krishnandu", "email": "krishnandugurey64@gmail.com"},
-                "bhavya": {"name": "Bhavya", "email": "sharmabhavya0905@gmail.com"},
-                "viraj": {"name": "Viraj", "email": "virajsawant129@gmail.com"},
+                "krishnandu": {"name": "Krishnandu", "email": ""},
+                "krishna": {"name": "Krishnandu", "email": ""},
+                "bhavya": {"name": "Bhavya", "email": ""},
+                "viraj": {"name": "Viraj", "email": ""},
                 "john": {"name": "John Doe", "email": "john.doe@example.com"},
                 "jane": {"name": "Jane Smith", "email": "jane.smith@company.com"}
             }
@@ -272,8 +272,8 @@ AVA Assistant"""
                 # SMTP Configuration
                 smtp_server = "smtp.gmail.com"
                 smtp_port = 587
-                email_username = "xypherheartz@gmail.com"
-                email_password = "ejyw erad eupc zepw"
+                email_username = "
+                email_password = ""
                 
                 # Create message
                 msg = MIMEMultipart()
